@@ -1,0 +1,185 @@
+@media(max-width:1000px){
+
+.hero{
+
+flex-direction:column-reverse;
+
+justify-content:center;
+
+text-align:center;
+
+gap:50px;
+
+padding-top:120px;
+
+}
+
+.hero-left h1{
+
+font-size:50px;
+
+}
+
+.hero-left h2{
+
+font-size:30px;
+
+}
+
+.hero-btn{
+
+justify-content:center;
+
+}
+
+.social{
+
+justify-content:center;
+
+}
+
+.hero-right img{
+
+width:300px;
+height:300px;
+
+}
+
+.circle{
+
+width:320px;
+
+height:320px;
+
+}
+
+nav{
+
+display:none;
+
+}
+
+.menu{
+
+display:block;
+
+}
+
+}
+/* ===============================
+   ABOUT
+=============================== */
+
+@media(max-width:992px){
+
+.about-container{
+    flex-direction:column;
+    text-align:center;
+}
+
+.about-image img{
+    width:300px;
+    height:300px;
+}
+
+.about-info{
+    grid-template-columns:1fr;
+}
+
+.stats{
+    grid-template-columns:repeat(2,1fr);
+}
+
+.timeline::before{
+    left:25px;
+}
+
+.timeline-item{
+    width:100%;
+    left:0!important;
+    padding-left:70px;
+    padding-right:0;
+}
+
+.timeline-content::before{
+    left:-55px!important;
+}
+
+}
+
+@media(max-width:600px){
+
+.stats{
+    grid-template-columns:1fr;
+}
+
+.about-content h3{
+    font-size:30px;
+}
+
+.section-title h2{
+    font-size:34px;
+}
+
+}
+@media(max-width:992px){
+
+.skills-container{
+    grid-template-columns:1fr;
+}
+
+.service-container{
+    grid-template-columns:1fr;
+}
+}
+@media(max-width:992px){
+.project-grid, .certificate-grid{
+    grid-template-columns:repeat(2, 1fr);
+}
+}
+@media(max-width:768px){
+.project-grid, .certificate-grid{
+    grid-template-columns:1fr;
+}
+
+.project-filter{
+    gap:12px;
+}
+
+.project-filter button{
+    width:150px;
+}
+
+}
+/* ==================================
+   CERTIFICATES RESPONSIVE
+================================== */
+
+
+
+@media(max-width:600px){
+
+.certificate-buttons{
+
+flex-direction:column;
+
+}
+
+.certificate-content h3{
+
+font-size:22px;
+
+}
+
+}
+@media(max-width:992px){
+
+.contact-container{
+    grid-template-columns:1fr;
+}
+
+.contact-form{
+    padding:30px;
+}
+
+}
